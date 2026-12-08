@@ -1,0 +1,56 @@
+[
+  {
+    "split": "train",
+    "env": "train_e0.1",
+    "e": 0.1,
+    "N": 27000,
+    "P(y=1)": 0.4991,
+    "acc_color_only": 0.8981,
+    "acc_shape_only": 0.7506
+  },
+  {
+    "split": "train",
+    "env": "train_e0.2",
+    "e": 0.2,
+    "N": 27000,
+    "P(y=1)": 0.4972,
+    "acc_color_only": 0.8024,
+    "acc_shape_only": 0.7506
+  },
+  {
+    "split": "val",
+    "env": "val_e0.1",
+    "e": 0.1,
+    "N": 3000,
+    "P(y=1)": 0.4917,
+    "acc_color_only": 0.8973,
+    "acc_shape_only": 0.7543
+  },
+  {
+    "split": "val",
+    "env": "val_e0.2",
+    "e": 0.2,
+    "N": 3000,
+    "P(y=1)": 0.4907,
+    "acc_color_only": 0.808,
+    "acc_shape_only": 0.7353
+  },
+  {
+    "split": "test",
+    "env": "test_e0.5",
+    "e": 0.5,
+    "N": 10000,
+    "P(y=1)": 0.4879,
+    "acc_color_only": 0.4973,
+    "acc_shape_only": 0.7502
+  },
+  {
+    "split": "test",
+    "env": "test_e0.9",
+    "e": 0.9,
+    "N": 10000,
+    "P(y=1)": 0.4904,
+    "acc_color_only": 0.1019,
+    "acc_shape_only": 0.7509
+  }
+]

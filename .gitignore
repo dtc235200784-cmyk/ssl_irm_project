@@ -1,0 +1,18 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dữ liệu (tự tải lại khi chạy step1) và trọng số mô hình (tự sinh khi chạy)
+data/
+checkpoints/
+*.pt
+*.pth
+
+# IDE / hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
