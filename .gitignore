@@ -1,0 +1,20 @@
+# Môi trường ảo & cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dữ liệu CIFAR-10 (tự tải khi chạy) và kết quả huấn luyện (trọng số rất nặng)
+data/
+runs/
+runs_*/
+*.pt
+*.pth
+*.tmp
+
+# IDE / hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
