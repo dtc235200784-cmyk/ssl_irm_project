@@ -142,6 +142,8 @@ Môi trường viết mã không tải được CIFAR-10, nên mã được ki�
 - Bước 3: kiểm tra trên 200 lô ngẫu nhiên. Cả hai cách chọn đều cho 32 chỉ số khác nhau. Cách thích nghi không chọn phải chính nó, cặp dương hay 13 ứng viên đã bỏ. Cách ngẫu nhiên chọn mỗi ứng viên với tần suất 32/126.
 - Bước 4: chạy đủ hai cấu hình, cùng seed thì cùng trọng số ban đầu. Ngắt rồi chạy tiếp cho nhật ký giống hệt chạy liền mạch. Đánh giá và Bước 5 xuất đủ bảng và hình.
 
+**Báo cáo** (Word, 71 trang) và mã nguồn dựng báo cáo nằm trong thư mục [`report/`](report/).
+
 **Chưa có kết quả thật trên CIFAR-10.** Nhóm cần chạy trên GPU rồi đưa `splits/`, `outputs/` và các file nhẹ trong `runs/` lên repo (không đưa file `.pt`).
 
 ## 8. Lưu ý khi viết báo cáo
